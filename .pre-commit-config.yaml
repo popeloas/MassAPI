@@ -1,0 +1,17 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v2.0.0
+    hooks:
+      - id: flake8
+        name: flake8
+        language: python
+        additional_dependencies:
+          - flake8-print
+
+  - repo: local
+    hooks:
+      - id: check_decorators_common
+        name: check_decorators_common
+        language: python
+        entry: python3 pre_commit_scripts/check_decorators.py --path='./tests/' --decorators 'testit.workItemIds' 'testit.externalId' 'testit.displayName' 'pytest.mark.Smoke|pytest.mark.Regress'
+        pass_filenames: false
