@@ -36,4 +36,4 @@ pip uninstall -y py-genproto
 1. Создать файл `connection_config.ini`.
 2. В TestIT перейти в свой [профиль](http://testit./user-profile) и скопировать секретный ключ API.
 3. Заполнить файл в соответствии с `connection_config_example.ini`, указав свой токен. Подробнее о параметрах [здесь](https://github.com/testit-tms/adapters-python).
-4. Запустить тесты выполнив команду `pytest path_to_file --testit`. Теперь отчеты будут отображаться во вкладке Автотесты проекта !Exolve (Telecom platform).
+4. Запустить тесты выполнив команду `pytest path_to_file --testit`. 
